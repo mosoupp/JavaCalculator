@@ -1,0 +1,166 @@
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      prefWidth="360"
+      prefHeight="580"
+      spacing="16"
+      styleClass="calculator"
+      stylesheets="@../styles/styles.css">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Header -->
+    <HBox alignment="CENTER_LEFT" spacing="10">
+        <Label text="Calculator" styleClass="heading"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button fx:id="historyButton"
+                text="↺"
+                styleClass="icon-button"/>
+    </HBox>
+
+    <!-- Calculator Display -->
+    <VBox styleClass="display-panel" spacing="8">
+
+        <Label text="STANDARD" styleClass="display-mode"/>
+
+        <Label fx:id="expressionLabel"
+               text=""
+               maxWidth="Infinity"
+               alignment="CENTER_RIGHT"
+               styleClass="expression"/>
+
+        <Label fx:id="resultLabel"
+               text="0"
+               maxWidth="Infinity"
+               alignment="CENTER_RIGHT"
+               styleClass="result"/>
+
+    </VBox>
+
+    <!-- Memory Buttons -->
+    <HBox spacing="8" alignment="CENTER">
+
+        <Button fx:id="memoryClear" text="MC"
+                maxWidth="Infinity" HBox.hgrow="ALWAYS"
+                styleClass="memory-button"/>
+
+        <Button fx:id="memoryRecall" text="MR"
+                maxWidth="Infinity" HBox.hgrow="ALWAYS"
+                styleClass="memory-button"/>
+
+        <Button fx:id="memoryAdd" text="M+"
+                maxWidth="Infinity" HBox.hgrow="ALWAYS"
+                styleClass="memory-button"/>
+
+        <Button fx:id="memorySubtract" text="M−"
+                maxWidth="Infinity" HBox.hgrow="ALWAYS"
+                styleClass="memory-button"/>
+
+    </HBox>
+
+    <!-- Calculator Keypad -->
+    <GridPane hgap="8" vgap="8" VBox.vgrow="ALWAYS">
+
+        <columnConstraints>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+        </columnConstraints>
+
+        <rowConstraints>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+        </rowConstraints>
+
+        <!-- Row 1 -->
+        <Button fx:id="clearButton" text="AC"
+                styleClass="function-button"
+                GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+
+        <Button fx:id="signButton" text="+/−"
+                styleClass="function-button"
+                GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+        <Button fx:id="percentButton"
+                styleClass="function-button"
+                GridPane.columnIndex="2"
+                GridPane.rowIndex="0">
+            <text>%</text>
+        </Button>
+
+        <Button fx:id="divideButton" text="÷"
+                styleClass="operator-button"
+                GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+
+        <!-- Row 2 -->
+        <Button fx:id="sevenButton" text="7"
+                GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+
+        <Button fx:id="eightButton" text="8"
+                GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+        <Button fx:id="nineButton" text="9"
+                GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+
+        <Button fx:id="multiplyButton" text="×"
+                styleClass="operator-button"
+                GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+
+        <!-- Row 3 -->
+        <Button fx:id="fourButton" text="4"
+                GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+
+        <Button fx:id="fiveButton" text="5"
+                GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+        <Button fx:id="sixButton" text="6"
+                GridPane.columnIndex="2" GridPane.rowIndex="2"/>
+
+        <Button fx:id="subtractButton" text="−"
+                styleClass="operator-button"
+                GridPane.columnIndex="3" GridPane.rowIndex="2"/>
+
+        <!-- Row 4 -->
+        <Button fx:id="oneButton" text="1"
+                GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+
+        <Button fx:id="twoButton" text="2"
+                GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+
+        <Button fx:id="threeButton" text="3"
+                GridPane.columnIndex="2" GridPane.rowIndex="3"/>
+
+        <Button fx:id="addButton" text="+"
+                styleClass="operator-button"
+                GridPane.columnIndex="3" GridPane.rowIndex="3"/>
+
+        <!-- Row 5 -->
+        <Button fx:id="deleteButton" text="⌫"
+                GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+
+        <Button fx:id="zeroButton" text="0"
+                GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+
+        <Button fx:id="decimalButton" text="."
+                GridPane.columnIndex="2" GridPane.rowIndex="4"/>
+
+        <Button fx:id="equalsButton" text="="
+                styleClass="equals-button"
+                GridPane.columnIndex="3" GridPane.rowIndex="4"/>
+
+    </GridPane>
+
+    <Label text="Standard Calculator"
+           styleClass="footer"
+           maxWidth="Infinity"
+           alignment="CENTER"/>
+
+</VBox>
