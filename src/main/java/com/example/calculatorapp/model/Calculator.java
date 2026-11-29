@@ -34,6 +34,13 @@ public class Calculator {
     public String getExpression() {
         if (operatorString.isEmpty()) {return "";};
 
-        return currentInput + " " + operatorString;
+        previousOperand = ParseDouble(currentInput);
+        String temp = currentInput;
+        currentInput = "";
+        return temp + " " + operatorString;
+    }
+
+    private double ParseDouble(String x) {
+        return Double.parseDouble(x);
     }
 }
