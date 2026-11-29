@@ -6,6 +6,6 @@ module com.example.calculatorapp {
     requires org.controlsfx.controls;
     requires eu.hansolo.tilesfx;
 
-    opens com.example.calculatorapp to javafx.fxml;
+    opens com.example.calculatorapp.controller to javafx.fxml;
     exports com.example.calculatorapp;
 }

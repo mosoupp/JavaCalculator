@@ -3,6 +3,7 @@
 <?import javafx.scene.layout.*?>
 
 <VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.calculatorapp.controller.CalculatorController"
       prefWidth="360"
       prefHeight="580"
       spacing="16"
@@ -98,56 +99,56 @@
 
         <Button fx:id="divideButton" text="÷"
                 styleClass="operator-button"
-                GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+                GridPane.columnIndex="3" GridPane.rowIndex="0" onAction="#handleOperator"/>
 
         <!-- Row 2 -->
         <Button fx:id="sevenButton" text="7"
-                GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                GridPane.columnIndex="0" GridPane.rowIndex="1" onAction="#handleNumber"/>
 
         <Button fx:id="eightButton" text="8"
-                GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                GridPane.columnIndex="1" GridPane.rowIndex="1" onAction="#handleNumber"/>
 
         <Button fx:id="nineButton" text="9"
-                GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+                GridPane.columnIndex="2" GridPane.rowIndex="1" onAction="#handleNumber"/>
 
         <Button fx:id="multiplyButton" text="×"
                 styleClass="operator-button"
-                GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+                GridPane.columnIndex="3" GridPane.rowIndex="1" onAction="#handleOperator"/>
 
         <!-- Row 3 -->
         <Button fx:id="fourButton" text="4"
-                GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                GridPane.columnIndex="0" GridPane.rowIndex="2" onAction="#handleNumber"/>
 
         <Button fx:id="fiveButton" text="5"
-                GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                GridPane.columnIndex="1" GridPane.rowIndex="2" onAction="#handleNumber"/>
 
         <Button fx:id="sixButton" text="6"
-                GridPane.columnIndex="2" GridPane.rowIndex="2"/>
+                GridPane.columnIndex="2" GridPane.rowIndex="2" onAction="#handleNumber"/>
 
         <Button fx:id="subtractButton" text="−"
                 styleClass="operator-button"
-                GridPane.columnIndex="3" GridPane.rowIndex="2"/>
+                GridPane.columnIndex="3" GridPane.rowIndex="2" onAction="#handleOperator"/>
 
         <!-- Row 4 -->
         <Button fx:id="oneButton" text="1"
-                GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                GridPane.columnIndex="0" GridPane.rowIndex="3" onAction="#handleNumber"/>
 
         <Button fx:id="twoButton" text="2"
-                GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+                GridPane.columnIndex="1" GridPane.rowIndex="3" onAction="#handleNumber"/>
 
         <Button fx:id="threeButton" text="3"
-                GridPane.columnIndex="2" GridPane.rowIndex="3"/>
+                GridPane.columnIndex="2" GridPane.rowIndex="3" onAction="#handleNumber"/>
 
         <Button fx:id="addButton" text="+"
                 styleClass="operator-button"
-                GridPane.columnIndex="3" GridPane.rowIndex="3"/>
+                GridPane.columnIndex="3" GridPane.rowIndex="3" onAction="#handleOperator"/>
 
         <!-- Row 5 -->
         <Button fx:id="deleteButton" text="⌫"
                 GridPane.columnIndex="0" GridPane.rowIndex="4"/>
 
         <Button fx:id="zeroButton" text="0"
-                GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+                GridPane.columnIndex="1" GridPane.rowIndex="4" onAction="#handleNumber"/>
 
         <Button fx:id="decimalButton" text="."
                 GridPane.columnIndex="2" GridPane.rowIndex="4"/>
