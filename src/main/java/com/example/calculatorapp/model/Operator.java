@@ -4,5 +4,6 @@ public enum Operator {
     ADD,
     SUBTRACT,
     MULTIPLY,
-    DIVIDE
+    DIVIDE,
+    EQUALS
 }

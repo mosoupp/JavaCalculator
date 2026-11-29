@@ -155,7 +155,7 @@
 
         <Button fx:id="equalsButton" text="="
                 styleClass="equals-button"
-                GridPane.columnIndex="3" GridPane.rowIndex="4"/>
+                GridPane.columnIndex="3" GridPane.rowIndex="4" onAction="#calculate"/>
 
     </GridPane>
 

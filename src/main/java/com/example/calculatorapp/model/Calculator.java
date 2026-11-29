@@ -34,6 +34,7 @@ public class Calculator {
     public String getExpression() {
         if (operatorString.isEmpty()) {return "";};
 
+
         previousOperand = ParseDouble(currentInput);
         String temp = currentInput;
         currentInput = "";
@@ -42,5 +43,38 @@ public class Calculator {
 
     private double ParseDouble(String x) {
         return Double.parseDouble(x);
+    }
+
+    public void evaluate() {
+        double currentOperand = ParseDouble(currentInput);
+
+        double result = calculate(
+                previousOperand,
+                currentOperand,
+                pendingOperator
+        );
+
+        currentInput = "0";
+        previousOperand = 0;
+        pendingOperator = null;
+    }
+
+    // Calculate where x is the previous operand and y is the current operand
+    private double calculate(double x, double y, Operator operator) {
+        switch (operator) {
+            case ADD -> {
+                return x+y;
+            }
+            case SUBTRACT -> {
+                return x-y;
+            }
+            case MULTIPLY -> {
+                return x*y;
+            }
+            case DIVIDE -> {
+                return x/y;
+            }
+        }
+        return 0;
     }
 }

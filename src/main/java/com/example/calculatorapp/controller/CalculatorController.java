@@ -44,5 +44,11 @@ public class CalculatorController extends Calculator {
     public void updateExpression() {
         expressionLabel.setText(calculator.getExpression());
     }
+
+    @FXML
+    private void calculate(ActionEvent e) {
+        calculator.evaluate();
+        updateDisplay();
+    }
 }
 
