@@ -48,6 +48,7 @@ public class CalculatorController extends Calculator {
     @FXML
     private void calculate(ActionEvent e) {
         calculator.evaluate();
+        updateExpression();
         updateDisplay();
     }
 }

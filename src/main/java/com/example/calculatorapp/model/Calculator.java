@@ -1,17 +1,17 @@
 package com.example.calculatorapp.model;
 
-import eu.hansolo.tilesfx.addons.Switch;
-
 public class Calculator {
 
     private String currentInput = "0";
     private double previousOperand;
     private Operator pendingOperator;
     private String operatorString = "";
+    private boolean startNewInput = true;
 
     public void inputDigit(String input) {
         if (currentInput.equals("0")) {
             currentInput = input;
+            startNewInput = false;
             return;
         }
         currentInput += input;
@@ -28,7 +28,11 @@ public class Calculator {
     }
 
     public String getDisplay() {
-        return currentInput;
+        String temp = currentInput;
+        if (startNewInput) {
+            currentInput = "0";
+        }
+        return temp;
     }
 
     public String getExpression() {
@@ -54,9 +58,7 @@ public class Calculator {
                 pendingOperator
         );
 
-        currentInput = "0";
-        previousOperand = 0;
-        pendingOperator = null;
+        currentInput = Double.toString(result);
     }
 
     // Calculate where x is the previous operand and y is the current operand
